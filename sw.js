@@ -1,4 +1,4 @@
-const CACHE = 'q313-v1';
+const CACHE = 'q313-v2';
 const ASSETS = ['./', './index.html', './manifest.json', './icon-192.png',
                 './icon-512.png', './icon-maskable-512.png'];
 
